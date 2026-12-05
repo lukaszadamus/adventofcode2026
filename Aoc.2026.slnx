@@ -2,4 +2,5 @@
   <Project Path="day01/day01.csproj" />
   <Project Path="day02/day02.csproj" />
   <Project Path="day03/day03.csproj" />
+  <Project Path="day04/day04.csproj" />
 </Solution>
